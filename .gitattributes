@@ -1,0 +1,8 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+*.psd binary
+*.kra binary
+*.mp4 binary
+*.unitypackage binary
+*.gif binary
+*.docx binary
